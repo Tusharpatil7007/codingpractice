@@ -1,0 +1,50 @@
+static type langauge 
+--------------------------------------------
+static type langauge means langauge specify the datatype to the variable 
+
+dynamic type langauge 
+----------------------------------------------
+dynamic type langauge means langauge not specify datatype to the variable 
+means there is no need to specify datatype at compile time it automatically 
+assign at runtime  by dynamic type langauge
+
+datatype of js
+--------------------
+1 -  let
+2 - const
+3 - var 
+
+Redeclaration
+-------------------
+var = allow
+let = not 
+const = not 
+
+Reinitialization
+---------------------
+var  = allow
+let  = allow
+const = not
+
+Declare without initialization
+--------------------------------
+let = yes
+var = yes 
+const = not
+
+scope
+-----------
+var = function level 
+const = block level
+let = block
+
+supperts hoisting
+----------------------
+let = not
+var = yes
+const = not
+
+hoisting in javascript
+------------------------
+hoisting is a facility in javascript where we can initialize a variable first and after that we can declare it means we can use a variable before
+
